@@ -1,0 +1,642 @@
+{
+  "timestamp": "2026-01-13T23:34:21.872Z",
+  "source": "Polymarket",
+  "totalMatches": 31,
+  "matches": [
+    {
+      "eventId": "160079",
+      "title": "Senegal vs. Egypt",
+      "slug": "acn-sen-egy-2026-01-14",
+      "startTime": "2026-01-12T17:17:00.960257Z",
+      "team1": {
+        "name": "Egypt",
+        "odds": 4.55,
+        "probability": "22.0%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 3.08,
+        "probability": "32.5%"
+      },
+      "team2": {
+        "name": "Senegal",
+        "odds": 2.15,
+        "probability": "46.5%"
+      }
+    },
+    {
+      "eventId": "160080",
+      "title": "Nigeria vs. Morocco",
+      "slug": "acn-nga-mar-2026-01-14",
+      "startTime": "2026-01-12T17:17:00.961138Z",
+      "team1": {
+        "name": "Nigeria",
+        "odds": 3.85,
+        "probability": "26.0%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 3.23,
+        "probability": "31.0%"
+      },
+      "team2": {
+        "name": "Morocco",
+        "odds": 2.27,
+        "probability": "44.0%"
+      }
+    },
+    {
+      "eventId": "134286",
+      "title": "Hamburger SV vs. Bayer 04 Leverkusen",
+      "slug": "bun-hsv-b04-2026-01-13",
+      "startTime": "2025-12-31T05:13:52.60818Z",
+      "team1": {
+        "name": "Hamburger SV",
+        "odds": 3.45,
+        "probability": "29.0%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 3.92,
+        "probability": "25.5%"
+      },
+      "team2": {
+        "name": "Bayer 04 Leverkusen",
+        "odds": 2.27,
+        "probability": "44.0%"
+      }
+    },
+    {
+      "eventId": "136140",
+      "title": "VfL Wolfsburg vs. FC St. Pauli 1910",
+      "slug": "bun-wol-pau-2026-01-14",
+      "startTime": "2026-01-01T05:16:50.07415Z",
+      "team1": {
+        "name": "FC St. Pauli 1910",
+        "odds": 4.26,
+        "probability": "23.5%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 3.77,
+        "probability": "26.5%"
+      },
+      "team2": {
+        "name": "VfL Wolfsburg",
+        "odds": 2,
+        "probability": "50.0%"
+      }
+    },
+    {
+      "eventId": "136144",
+      "title": "TSG 1899 Hoffenheim vs. Borussia Mönchengladbach",
+      "slug": "bun-hof-moe-2026-01-14",
+      "startTime": "2026-01-01T05:16:58.075528Z",
+      "team1": {
+        "name": "Borussia Mönchengladbach",
+        "odds": 4.08,
+        "probability": "24.5%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 4.08,
+        "probability": "24.5%"
+      },
+      "team2": {
+        "name": "TSG 1899 Hoffenheim",
+        "odds": 1.94,
+        "probability": "51.5%"
+      }
+    },
+    {
+      "eventId": "136145",
+      "title": "1. FC Köln vs. FC Bayern München",
+      "slug": "bun-koe-bay-2026-01-14",
+      "startTime": "2026-01-01T05:16:50.08079Z",
+      "team1": {
+        "name": "1. FC Köln",
+        "odds": 13.33,
+        "probability": "7.5%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 8,
+        "probability": "12.5%"
+      },
+      "team2": {
+        "name": "FC Bayern München",
+        "odds": 1.26,
+        "probability": "79.5%"
+      }
+    },
+    {
+      "eventId": "136142",
+      "title": "RB Leipzig vs. SC Freiburg",
+      "slug": "bun-lei-fre-2026-01-14",
+      "startTime": "2026-01-01T05:16:58.068808Z",
+      "team1": {
+        "name": "SC Freiburg",
+        "odds": 4.88,
+        "probability": "20.5%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 4.17,
+        "probability": "24.0%"
+      },
+      "team2": {
+        "name": "RB Leipzig",
+        "odds": 1.8,
+        "probability": "55.5%"
+      }
+    },
+    {
+      "eventId": "136141",
+      "title": "SSC Napoli vs. Parma Calcio 1913",
+      "slug": "sea-nap-par-2026-01-14",
+      "startTime": "2026-01-01T05:16:58.070964Z",
+      "team1": {
+        "name": "Parma Calcio 1913",
+        "odds": 13.33,
+        "probability": "7.5%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 5.71,
+        "probability": "17.5%"
+      },
+      "team2": {
+        "name": "SSC Napoli",
+        "odds": 1.34,
+        "probability": "74.5%"
+      }
+    },
+    {
+      "eventId": "136143",
+      "title": "FC Internazionale Milano vs. US Lecce",
+      "slug": "sea-int-lec-2026-01-14",
+      "startTime": "2026-01-01T05:16:58.073248Z",
+      "team1": {
+        "name": "US Lecce",
+        "odds": 25.64,
+        "probability": "3.9%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 9.52,
+        "probability": "10.5%"
+      },
+      "team2": {
+        "name": "FC Internazionale Milano",
+        "odds": 1.16,
+        "probability": "86.0%"
+      }
+    },
+    {
+      "eventId": "107665",
+      "title": "Club Puebla vs. Mazatlán FC",
+      "slug": "mex-pue-maz-2026-01-13",
+      "startTime": "2025-12-17T17:51:16.119134Z",
+      "team1": {
+        "name": "Mazatlán FC",
+        "odds": 76.92,
+        "probability": "1.3%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 18.18,
+        "probability": "5.5%"
+      },
+      "team2": {
+        "name": "Club Puebla",
+        "odds": 1.07,
+        "probability": "93.5%"
+      }
+    },
+    {
+      "eventId": "107664",
+      "title": "CF Pachuca vs. Club León FC",
+      "slug": "mex-pac-leo-2026-01-13",
+      "startTime": "2025-12-17T17:51:16.102481Z",
+      "team1": {
+        "name": "Club León FC",
+        "odds": 4.76,
+        "probability": "21.0%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 4,
+        "probability": "25.0%"
+      },
+      "team2": {
+        "name": "CF Pachuca",
+        "odds": 1.85,
+        "probability": "54.0%"
+      }
+    },
+    {
+      "eventId": "107663",
+      "title": "Club Necaxa vs. CF Monterrey",
+      "slug": "mex-nec-mon1-2026-01-13",
+      "startTime": "2025-12-17T17:51:16.105226Z",
+      "team1": {
+        "name": "Club Necaxa",
+        "odds": 2.82,
+        "probability": "35.5%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 3.77,
+        "probability": "26.5%"
+      },
+      "team2": {
+        "name": "CF Monterrey",
+        "odds": 2.63,
+        "probability": "38.0%"
+      }
+    },
+    {
+      "eventId": "107667",
+      "title": "CF Cruz Azul vs. Atlas FC",
+      "slug": "mex-caz-atl-2026-01-13",
+      "startTime": "2025-12-17T17:51:16.115991Z",
+      "team1": {
+        "name": "Atlas FC",
+        "odds": 8.7,
+        "probability": "11.5%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 5.56,
+        "probability": "18.0%"
+      },
+      "team2": {
+        "name": "CF Cruz Azul",
+        "odds": 1.42,
+        "probability": "70.5%"
+      }
+    },
+    {
+      "eventId": "107666",
+      "title": "FC Juárez vs. CD Guadalajara",
+      "slug": "mex-jua-gua-2026-01-13",
+      "startTime": "2025-12-17T17:51:16.121956Z",
+      "team1": {
+        "name": "FC Juárez",
+        "odds": 5.13,
+        "probability": "19.5%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 3.77,
+        "probability": "26.5%"
+      },
+      "team2": {
+        "name": "CD Guadalajara",
+        "odds": 1.85,
+        "probability": "54.0%"
+      }
+    },
+    {
+      "eventId": "110063",
+      "title": "Querétaro FC vs. Club Tijuana",
+      "slug": "mex-que-tij-2026-01-14",
+      "startTime": "2025-12-18T17:48:31.299396Z",
+      "team1": {
+        "name": "Querétaro FC",
+        "odds": 2.78,
+        "probability": "36.0%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 3.45,
+        "probability": "29.0%"
+      },
+      "team2": {
+        "name": "Club Tijuana",
+        "odds": 2.78,
+        "probability": "36.0%"
+      }
+    },
+    {
+      "eventId": "110064",
+      "title": "CF América vs. Atlético San Luis",
+      "slug": "mex-ame-asl-2026-01-14",
+      "startTime": "2025-12-18T17:48:48.6499Z",
+      "team1": {
+        "name": "Atlético San Luis",
+        "odds": 7.69,
+        "probability": "13.0%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 5.26,
+        "probability": "19.0%"
+      },
+      "team2": {
+        "name": "CF América",
+        "odds": 1.46,
+        "probability": "68.5%"
+      }
+    },
+    {
+      "eventId": "110066",
+      "title": "Tigres de la UANL vs. Pumas de la UNAM",
+      "slug": "mex-tig-pum-2026-01-14",
+      "startTime": "2025-12-18T17:48:48.676999Z",
+      "team1": {
+        "name": "Pumas de la UNAM",
+        "odds": 6.25,
+        "probability": "16.0%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 4.17,
+        "probability": "24.0%"
+      },
+      "team2": {
+        "name": "Tigres de la UANL",
+        "odds": 1.67,
+        "probability": "60.0%"
+      }
+    },
+    {
+      "eventId": "110065",
+      "title": "Deportivo Toluca FC vs. Club Santos Laguna",
+      "slug": "mex-tol-san-2026-01-14",
+      "startTime": "2025-12-18T17:48:48.680027Z",
+      "team1": {
+        "name": "Club Santos Laguna",
+        "odds": 11.76,
+        "probability": "8.5%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 8.33,
+        "probability": "12.0%"
+      },
+      "team2": {
+        "name": "Deportivo Toluca FC",
+        "odds": 1.27,
+        "probability": "79.0%"
+      }
+    },
+    {
+      "eventId": "151572",
+      "title": "Cultural y Deportiva Leonesa vs. Athletic Club",
+      "slug": "cdr-cul-ath-2026-01-13",
+      "startTime": "2026-01-08T18:07:20.925254Z",
+      "team1": {
+        "name": "Cultural y Deportiva Leonesa",
+        "odds": 2000,
+        "probability": "0.1%"
+      },
+      "draw": null,
+      "team2": {
+        "name": "Athletic Club",
+        "odds": 2000,
+        "probability": "0.1%"
+      }
+    },
+    {
+      "eventId": "151570",
+      "title": "Real Sociedad de Fútbol vs. CA Osasuna",
+      "slug": "cdr-rso-osa-2026-01-13",
+      "startTime": "2026-01-08T18:07:23.547331Z",
+      "team1": {
+        "name": "Real Sociedad de Fútbol",
+        "odds": 2000,
+        "probability": "0.1%"
+      },
+      "draw": null,
+      "team2": {
+        "name": "CA Osasuna",
+        "odds": 2000,
+        "probability": "0.1%"
+      }
+    },
+    {
+      "eventId": "155688",
+      "title": "Albacete Balompié vs. Real Madrid CF",
+      "slug": "cdr-alb-rma-2026-01-14",
+      "startTime": "2026-01-10T18:03:43.992889Z",
+      "team1": {
+        "name": "Albacete Balompié",
+        "odds": 14.29,
+        "probability": "7.0%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 7.69,
+        "probability": "13.0%"
+      },
+      "team2": {
+        "name": "Real Madrid CF",
+        "odds": 1.25,
+        "probability": "80.0%"
+      }
+    },
+    {
+      "eventId": "151574",
+      "title": "Deportivo Alavés vs. Rayo Vallecano de Madrid",
+      "slug": "cdr-ala-ray-2026-01-14",
+      "startTime": "2026-01-08T18:07:20.926824Z",
+      "team1": {
+        "name": "Rayo Vallecano de Madrid",
+        "odds": 3.33,
+        "probability": "30.0%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 3.13,
+        "probability": "32.0%"
+      },
+      "team2": {
+        "name": "Deportivo Alavés",
+        "odds": 2.63,
+        "probability": "38.0%"
+      }
+    },
+    {
+      "eventId": "151575",
+      "title": "Real Betis Balompié vs. Elche CF",
+      "slug": "cdr-bet-elc-2026-01-14",
+      "startTime": "2026-01-08T18:07:21.01318Z",
+      "team1": {
+        "name": "Elche CF",
+        "odds": 5.88,
+        "probability": "17.0%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 4.35,
+        "probability": "23.0%"
+      },
+      "team2": {
+        "name": "Real Betis Balompié",
+        "odds": 1.67,
+        "probability": "60.0%"
+      }
+    },
+    {
+      "eventId": "125615",
+      "title": "Damac Saudi Club vs. Al Ittihad Saudi Club",
+      "slug": "spl-dam-ith-2026-01-13",
+      "startTime": "2025-12-26T20:54:24.472761Z",
+      "team1": {
+        "name": "Damac Saudi Club",
+        "odds": 2000,
+        "probability": "0.1%"
+      },
+      "draw": null,
+      "team2": {
+        "name": "Al Ittihad Saudi Club",
+        "odds": 2000,
+        "probability": "0.1%"
+      }
+    },
+    {
+      "eventId": "125617",
+      "title": "Al Qadisiyah Saudi Club vs. Al Fayha Saudi Club",
+      "slug": "spl-qad-fay-2026-01-14",
+      "startTime": "2025-12-26T20:54:26.402968Z",
+      "team1": {
+        "name": "Al Fayha Saudi Club",
+        "odds": 7.14,
+        "probability": "14.0%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 4.76,
+        "probability": "21.0%"
+      },
+      "team2": {
+        "name": "Al Qadisiyah Saudi Club",
+        "odds": 1.49,
+        "probability": "67.0%"
+      }
+    },
+    {
+      "eventId": "125618",
+      "title": "Al Ahli Saudi Club vs. Al Taawoun Saudi Club",
+      "slug": "spl-ahl-taa-2026-01-14",
+      "startTime": "2025-12-26T20:54:26.401314Z",
+      "team1": {
+        "name": "Al Taawoun Saudi Club",
+        "odds": 5.41,
+        "probability": "18.5%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 4.44,
+        "probability": "22.5%"
+      },
+      "team2": {
+        "name": "Al Ahli Saudi Club",
+        "odds": 1.72,
+        "probability": "58.0%"
+      }
+    },
+    {
+      "eventId": "125619",
+      "title": "Al Shabab Saudi Club vs. NEOM SC",
+      "slug": "spl-sha-neo-2026-01-14",
+      "startTime": "2025-12-26T20:54:26.409946Z",
+      "team1": {
+        "name": "Al Shabab Saudi Club",
+        "odds": 2.82,
+        "probability": "35.5%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 3.7,
+        "probability": "27.0%"
+      },
+      "team2": {
+        "name": "NEOM SC",
+        "odds": 2.6,
+        "probability": "38.5%"
+      }
+    },
+    {
+      "eventId": "150420",
+      "title": "Big Bash League: Hobart Hurricanes vs Brisbane Heat (Game 1)",
+      "slug": "craus-hob-bri-2026-01-14",
+      "startTime": "2026-01-08T05:03:11.503682Z",
+      "team1": {
+        "name": "",
+        "odds": 2.02,
+        "probability": "49.5%"
+      },
+      "draw": null,
+      "team2": {
+        "name": "",
+        "odds": 1.96,
+        "probability": "51.0%"
+      }
+    },
+    {
+      "eventId": "150421",
+      "title": "Big Bash League: Hobart Hurricanes vs Brisbane Heat (Game 1) - Toss Match Double",
+      "slug": "craus-hob-bri-2026-01-14-toss-match-double",
+      "startTime": "2026-01-08T05:07:01.815469Z",
+      "team1": {
+        "name": "HOB",
+        "odds": 2.06,
+        "probability": "48.5%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 2,
+        "probability": "50.0%"
+      },
+      "team2": {
+        "name": "BRI",
+        "odds": 2,
+        "probability": "50.0%"
+      }
+    },
+    {
+      "eventId": "150422",
+      "title": "Big Bash League: Hobart Hurricanes vs Brisbane Heat (Game 1) - Most Sixes",
+      "slug": "craus-hob-bri-2026-01-14-most-sixes",
+      "startTime": "2026-01-08T05:07:05.427052Z",
+      "team1": {
+        "name": "HOB",
+        "odds": 2.08,
+        "probability": "48.0%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 2.08,
+        "probability": "48.0%"
+      },
+      "team2": {
+        "name": "BRI",
+        "odds": 2.08,
+        "probability": "48.0%"
+      }
+    },
+    {
+      "eventId": "150423",
+      "title": "Big Bash League: Hobart Hurricanes vs Brisbane Heat (Game 1) - Team Top Batter",
+      "slug": "craus-hob-bri-2026-01-14-team-top-batter",
+      "startTime": "2026-01-08T05:07:05.425897Z",
+      "team1": {
+        "name": "BRI",
+        "odds": 2.02,
+        "probability": "49.5%"
+      },
+      "draw": {
+        "name": "Draw",
+        "odds": 14.08,
+        "probability": "7.1%"
+      },
+      "team2": {
+        "name": "HOB",
+        "odds": 2,
+        "probability": "50.0%"
+      }
+    }
+  ]
+}

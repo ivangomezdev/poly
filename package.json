@@ -1,0 +1,17 @@
+{
+  "name": "polymarket-soccer-live",
+  "version": "1.0.0",
+  "description": "Fetch live soccer events from Polymarket",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "matcher": "node odds-matcher.js"
+  },
+  "dependencies": {
+    "ethers": "^6.9.0",
+    "fuse.js": "^7.1.0",
+    "node-fetch": "^3.3.2",
+    "playwright": "^1.57.0"
+  }
+}
